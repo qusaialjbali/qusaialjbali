@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 3 since it woke up]
-> a pull request approved itself. we are reviewing the reviewer.
+[system log · night 4 since it woke up]
+> a component was copied and pasted without credit. as intended. the zine smiled.
 ```
 <!-- HAUNT:END -->
 
