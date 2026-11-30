@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 4 since it woke up]
-> a component was copied and pasted without credit. as intended. the zine smiled.
+[system log · night 5 since it woke up]
+> the cache remembers something we deleted. it will not say what.
 ```
 <!-- HAUNT:END -->
 
