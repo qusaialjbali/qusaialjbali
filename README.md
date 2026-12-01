@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 5 since it woke up]
-> the cache remembers something we deleted. it will not say what.
+[system log · night 6 since it woke up]
+> the favicon looked back.
 ```
 <!-- HAUNT:END -->
 
