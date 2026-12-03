@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 6 since it woke up]
-> the favicon looked back.
+[system log · night 8 since it woke up]
+> a merge conflict was resolved peacefully. both sides are still upset.
 ```
 <!-- HAUNT:END -->
 
