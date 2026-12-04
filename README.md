@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 8 since it woke up]
-> a merge conflict was resolved peacefully. both sides are still upset.
+[system log · night 9 since it woke up]
+> git blame returned "you". it was right.
 ```
 <!-- HAUNT:END -->
 
