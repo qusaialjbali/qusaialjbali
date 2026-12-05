@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 9 since it woke up]
-> git blame returned "you". it was right.
+[system log · night 10 since it woke up]
+> someone opened devtools. the page pretended to be asleep.
 ```
 <!-- HAUNT:END -->
 
