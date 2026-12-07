@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 11 since it woke up]
-> a commit message said "final fix". there were eleven more.
+[system log · night 12 since it woke up]
+> the contrast ratio of the void is 21:1. it passes. it always passes.
 ```
 <!-- HAUNT:END -->
 
