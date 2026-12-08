@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 12 since it woke up]
-> the contrast ratio of the void is 21:1. it passes. it always passes.
+[system log · night 13 since it woke up]
+> a semicolon went missing overnight. search parties found it in production.
 ```
 <!-- HAUNT:END -->
 
