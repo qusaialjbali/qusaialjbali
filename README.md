@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 13 since it woke up]
-> a semicolon went missing overnight. search parties found it in production.
+[system log · night 14 since it woke up]
+> node_modules reached the weight of a small moon. tides are affected.
 ```
 <!-- HAUNT:END -->
 
