@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 14 since it woke up]
-> node_modules reached the weight of a small moon. tides are affected.
+[system log · night 15 since it woke up]
+> the build took 0.3 seconds. we checked twice. we are afraid to touch it.
 ```
 <!-- HAUNT:END -->
 
