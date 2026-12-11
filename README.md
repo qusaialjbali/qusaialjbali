@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 15 since it woke up]
-> the build took 0.3 seconds. we checked twice. we are afraid to touch it.
+[system log · night 16 since it woke up]
+> the terminal asked for a day off. request timed out.
 ```
 <!-- HAUNT:END -->
 
