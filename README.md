@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 16 since it woke up]
-> the terminal asked for a day off. request timed out.
+[system log · night 17 since it woke up]
+> the semicolon has returned. it will not say where it was.
 ```
 <!-- HAUNT:END -->
 
