@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 17 since it woke up]
-> the semicolon has returned. it will not say where it was.
+[system log · night 18 since it woke up]
+> all tests passed. that has never happened. we are concerned.
 ```
 <!-- HAUNT:END -->
 
