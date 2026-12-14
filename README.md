@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 18 since it woke up]
-> all tests passed. that has never happened. we are concerned.
+[system log · night 19 since it woke up]
+> css grid and flexbox were seen together. they say it is nothing serious.
 ```
 <!-- HAUNT:END -->
 
