@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 19 since it woke up]
-> css grid and flexbox were seen together. they say it is nothing serious.
+[system log · night 20 since it woke up]
+> the loading spinner stopped. nothing loaded. it just wanted to rest.
 ```
 <!-- HAUNT:END -->
 
