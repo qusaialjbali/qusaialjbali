@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 20 since it woke up]
-> the loading spinner stopped. nothing loaded. it just wanted to rest.
+[system log · night 21 since it woke up]
+> the confetti cannon fired with nobody near it. it was a good day for it.
 ```
 <!-- HAUNT:END -->
 
