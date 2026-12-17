@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 21 since it woke up]
-> the confetti cannon fired with nobody near it. it was a good day for it.
+[system log · night 22 since it woke up]
+> a button was pressed 4,000 times. it is not a door. it does not open.
 ```
 <!-- HAUNT:END -->
 
