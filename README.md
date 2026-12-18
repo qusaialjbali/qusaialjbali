@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 22 since it woke up]
-> a button was pressed 4,000 times. it is not a door. it does not open.
+[system log · night 23 since it woke up]
+> a z-index of 9999 was found. it was guarding a z-index of 99999.
 ```
 <!-- HAUNT:END -->
 
