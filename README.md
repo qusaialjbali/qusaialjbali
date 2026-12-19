@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 23 since it woke up]
-> a z-index of 9999 was found. it was guarding a z-index of 99999.
+[system log · night 24 since it woke up]
+> the 404 page found something. it is not telling us what.
 ```
 <!-- HAUNT:END -->
 
