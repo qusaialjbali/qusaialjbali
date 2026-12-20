@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 24 since it woke up]
-> the 404 page found something. it is not telling us what.
+[system log · night 25 since it woke up]
+> someone typed sudo with feeling.
 ```
 <!-- HAUNT:END -->
 
