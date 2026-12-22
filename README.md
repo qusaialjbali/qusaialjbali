@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 26 since it woke up]
-> the dark mode toggle switched itself on at 3am. nobody touched it. nobody.
+[system log · night 27 since it woke up]
+> the cursor blinked in morse code. it spelled "ship it".
 ```
 <!-- HAUNT:END -->
 
