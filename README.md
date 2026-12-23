@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 27 since it woke up]
-> the cursor blinked in morse code. it spelled "ship it".
+[system log · night 28 since it woke up]
+> prefers-reduced-motion is on. the ghosts are moving more slowly today, out of respect.
 ```
 <!-- HAUNT:END -->
 
