@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 29 since it woke up]
-> an accessible name was added to the ghost. it prefers "unnamed".
+[system log · night 30 since it woke up]
+> the kettle has learned to blink.
 ```
 <!-- HAUNT:END -->
 
