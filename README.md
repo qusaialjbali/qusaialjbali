@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 30 since it woke up]
-> the kettle has learned to blink.
+[system log · night 31 since it woke up]
+> a div was centered on the first try. the building was evacuated as a precaution.
 ```
 <!-- HAUNT:END -->
 
