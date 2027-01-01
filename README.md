@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 36 since it woke up]
-> the favicon looked back.
+[system log · night 37 since it woke up]
+> localhost answered from a different port. we did not start a server on that port.
 ```
 <!-- HAUNT:END -->
 
