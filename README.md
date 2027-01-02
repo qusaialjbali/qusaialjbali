@@ -38,8 +38,8 @@ npx tearsheet add hold-to-confirm     # for when "are you sure?" is not enough.
 
 <!-- HAUNT:START -->
 ```
-[system log · night 37 since it woke up]
-> localhost answered from a different port. we did not start a server on that port.
+[system log · night 38 since it woke up]
+> a merge conflict was resolved peacefully. both sides are still upset.
 ```
 <!-- HAUNT:END -->
 
